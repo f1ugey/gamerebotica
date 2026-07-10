@@ -1,0 +1,425 @@
+gdjs.EndCode = {};
+gdjs.EndCode.localVariables = [];
+gdjs.EndCode.idToCallbackMap = new Map();
+gdjs.EndCode.GDWINObjects1= [];
+gdjs.EndCode.GDWINObjects2= [];
+gdjs.EndCode.GDBackground_9595Mountain_95953Objects1= [];
+gdjs.EndCode.GDBackground_9595Mountain_95953Objects2= [];
+gdjs.EndCode.GDAlternative_9595Small_9595towerObjects1= [];
+gdjs.EndCode.GDAlternative_9595Small_9595towerObjects2= [];
+gdjs.EndCode.GDAlternative_9595towerObjects1= [];
+gdjs.EndCode.GDAlternative_9595towerObjects2= [];
+gdjs.EndCode.GDAlternative_9595Small_9595CastleObjects1= [];
+gdjs.EndCode.GDAlternative_9595Small_9595CastleObjects2= [];
+gdjs.EndCode.GDBackground_9595Mountain_95952Objects1= [];
+gdjs.EndCode.GDBackground_9595Mountain_95952Objects2= [];
+gdjs.EndCode.GDBackground_9595Mountain_95951Objects1= [];
+gdjs.EndCode.GDBackground_9595Mountain_95951Objects2= [];
+gdjs.EndCode.GDGreen_9595house_95951Objects1= [];
+gdjs.EndCode.GDGreen_9595house_95951Objects2= [];
+gdjs.EndCode.GDGreen_9595house_9595small_95952Objects1= [];
+gdjs.EndCode.GDGreen_9595house_9595small_95952Objects2= [];
+gdjs.EndCode.GDGreen_9595house_9595small_95951Objects1= [];
+gdjs.EndCode.GDGreen_9595house_9595small_95951Objects2= [];
+gdjs.EndCode.GDGreen_9595house_95952Objects1= [];
+gdjs.EndCode.GDGreen_9595house_95952Objects2= [];
+gdjs.EndCode.GDMayan_9595PyramidObjects1= [];
+gdjs.EndCode.GDMayan_9595PyramidObjects2= [];
+gdjs.EndCode.GDRed_9595house_95951Objects1= [];
+gdjs.EndCode.GDRed_9595house_95951Objects2= [];
+gdjs.EndCode.GDRed_9595house_9595small_95952Objects1= [];
+gdjs.EndCode.GDRed_9595house_9595small_95952Objects2= [];
+gdjs.EndCode.GDRed_9595house_9595small_95951Objects1= [];
+gdjs.EndCode.GDRed_9595house_9595small_95951Objects2= [];
+gdjs.EndCode.GDSmall_9595CastleObjects1= [];
+gdjs.EndCode.GDSmall_9595CastleObjects2= [];
+gdjs.EndCode.GDSmall_9595towerObjects1= [];
+gdjs.EndCode.GDSmall_9595towerObjects2= [];
+gdjs.EndCode.GDRed_9595house_95952Objects1= [];
+gdjs.EndCode.GDRed_9595house_95952Objects2= [];
+gdjs.EndCode.GDTowerObjects1= [];
+gdjs.EndCode.GDTowerObjects2= [];
+gdjs.EndCode.GDAlternative_9595Bush_95953Objects1= [];
+gdjs.EndCode.GDAlternative_9595Bush_95953Objects2= [];
+gdjs.EndCode.GDpyramidObjects1= [];
+gdjs.EndCode.GDpyramidObjects2= [];
+gdjs.EndCode.GDDead_9595treeObjects1= [];
+gdjs.EndCode.GDDead_9595treeObjects2= [];
+gdjs.EndCode.GDAlternative_9595Bush_95951Objects1= [];
+gdjs.EndCode.GDAlternative_9595Bush_95951Objects2= [];
+gdjs.EndCode.GDAlternative_9595Bush_95952Objects1= [];
+gdjs.EndCode.GDAlternative_9595Bush_95952Objects2= [];
+gdjs.EndCode.GDAlternative_9595Bush_95954Objects1= [];
+gdjs.EndCode.GDAlternative_9595Bush_95954Objects2= [];
+gdjs.EndCode.GDFrozen_9595pine_9595treeObjects1= [];
+gdjs.EndCode.GDFrozen_9595pine_9595treeObjects2= [];
+gdjs.EndCode.GDFrozen_9595treeObjects1= [];
+gdjs.EndCode.GDFrozen_9595treeObjects2= [];
+gdjs.EndCode.GDFrozen_9595long_9595treeObjects1= [];
+gdjs.EndCode.GDFrozen_9595long_9595treeObjects2= [];
+gdjs.EndCode.GDGreen_9595Small_9595tree_95951Objects1= [];
+gdjs.EndCode.GDGreen_9595Small_9595tree_95951Objects2= [];
+gdjs.EndCode.GDGreen_9595Small_9595tree_95952Objects1= [];
+gdjs.EndCode.GDGreen_9595Small_9595tree_95952Objects2= [];
+gdjs.EndCode.GDGreen_9595Small_9595tree_95953Objects1= [];
+gdjs.EndCode.GDGreen_9595Small_9595tree_95953Objects2= [];
+gdjs.EndCode.GDGreen_9595small_9595tree_95954Objects1= [];
+gdjs.EndCode.GDGreen_9595small_9595tree_95954Objects2= [];
+gdjs.EndCode.GDGreen_9595small_9595tree_95955Objects1= [];
+gdjs.EndCode.GDGreen_9595small_9595tree_95955Objects2= [];
+gdjs.EndCode.GDGreen_9595small_9595tree_95956Objects1= [];
+gdjs.EndCode.GDGreen_9595small_9595tree_95956Objects2= [];
+gdjs.EndCode.GDLong_9595orange_9595treeObjects1= [];
+gdjs.EndCode.GDLong_9595orange_9595treeObjects2= [];
+gdjs.EndCode.GDLong_9595treeObjects1= [];
+gdjs.EndCode.GDLong_9595treeObjects2= [];
+gdjs.EndCode.GDLong_9595snow_9595treeObjects1= [];
+gdjs.EndCode.GDLong_9595snow_9595treeObjects2= [];
+gdjs.EndCode.GDOrange_9595Bush_95951Objects1= [];
+gdjs.EndCode.GDOrange_9595Bush_95951Objects2= [];
+gdjs.EndCode.GDOrange_9595Bush_95953Objects1= [];
+gdjs.EndCode.GDOrange_9595Bush_95953Objects2= [];
+gdjs.EndCode.GDOrange_9595Bush_95954Objects1= [];
+gdjs.EndCode.GDOrange_9595Bush_95954Objects2= [];
+gdjs.EndCode.GDOrange_9595Bush_95952Objects1= [];
+gdjs.EndCode.GDOrange_9595Bush_95952Objects2= [];
+gdjs.EndCode.GDOrange_9595pine_9595treeObjects1= [];
+gdjs.EndCode.GDOrange_9595pine_9595treeObjects2= [];
+gdjs.EndCode.GDOrange_9595small_9595tree_95951Objects1= [];
+gdjs.EndCode.GDOrange_9595small_9595tree_95951Objects2= [];
+gdjs.EndCode.GDOrange_9595small_9595tree_95953Objects1= [];
+gdjs.EndCode.GDOrange_9595small_9595tree_95953Objects2= [];
+gdjs.EndCode.GDOrange_9595treeObjects1= [];
+gdjs.EndCode.GDOrange_9595treeObjects2= [];
+gdjs.EndCode.GDOrange_9595small_9595tree_95952Objects1= [];
+gdjs.EndCode.GDOrange_9595small_9595tree_95952Objects2= [];
+gdjs.EndCode.GDPalm_9595treeObjects1= [];
+gdjs.EndCode.GDPalm_9595treeObjects2= [];
+gdjs.EndCode.GDSnow_9595pine_9595treeObjects1= [];
+gdjs.EndCode.GDSnow_9595pine_9595treeObjects2= [];
+gdjs.EndCode.GDPine_9595treeObjects1= [];
+gdjs.EndCode.GDPine_9595treeObjects2= [];
+gdjs.EndCode.GDTreeObjects1= [];
+gdjs.EndCode.GDTreeObjects2= [];
+gdjs.EndCode.GDbush_95951Objects1= [];
+gdjs.EndCode.GDbush_95951Objects2= [];
+gdjs.EndCode.GDSnow_9595treeObjects1= [];
+gdjs.EndCode.GDSnow_9595treeObjects2= [];
+gdjs.EndCode.GDbush_95952Objects1= [];
+gdjs.EndCode.GDbush_95952Objects2= [];
+gdjs.EndCode.GDbush_95953Objects1= [];
+gdjs.EndCode.GDbush_95953Objects2= [];
+gdjs.EndCode.GDbush_95954Objects1= [];
+gdjs.EndCode.GDbush_95954Objects2= [];
+gdjs.EndCode.GDcactus_95951Objects1= [];
+gdjs.EndCode.GDcactus_95951Objects2= [];
+gdjs.EndCode.GDcactus_95952Objects1= [];
+gdjs.EndCode.GDcactus_95952Objects2= [];
+gdjs.EndCode.GDcactus_95953Objects1= [];
+gdjs.EndCode.GDcactus_95953Objects2= [];
+gdjs.EndCode.GDFull_9595moonObjects1= [];
+gdjs.EndCode.GDFull_9595moonObjects2= [];
+gdjs.EndCode.GDIron_9595fenceObjects1= [];
+gdjs.EndCode.GDIron_9595fenceObjects2= [];
+gdjs.EndCode.GDSunObjects1= [];
+gdjs.EndCode.GDSunObjects2= [];
+
+
+gdjs.EndCode.asyncCallback90306780 = function (runtimeScene, asyncObjectsList) {
+asyncObjectsList.restoreLocalVariablesContainers(gdjs.EndCode.localVariables);
+{gdjs.evtTools.runtimeScene.stopGame(runtimeScene);
+}
+gdjs.EndCode.localVariables.length = 0;
+}
+gdjs.EndCode.idToCallbackMap.set(90306780, gdjs.EndCode.asyncCallback90306780);
+gdjs.EndCode.eventsList0 = function(runtimeScene) {
+
+{
+
+
+{
+{
+const asyncObjectsList = new gdjs.LongLivedObjectsList();
+asyncObjectsList.backupLocalVariablesContainers(gdjs.EndCode.localVariables);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(5), (runtimeScene) => (gdjs.EndCode.asyncCallback90306780(runtimeScene, asyncObjectsList)), 90306780, asyncObjectsList);
+}
+}
+
+}
+
+
+};gdjs.EndCode.eventsList1 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+isConditionTrue_0 = gdjs.evtTools.runtimeScene.sceneJustBegins(runtimeScene);
+if (isConditionTrue_0) {
+
+{ //Subevents
+gdjs.EndCode.eventsList0(runtimeScene);} //End of subevents
+}
+
+}
+
+
+};
+
+gdjs.EndCode.func = function(runtimeScene) {
+runtimeScene.getOnceTriggers().startNewFrame();
+
+gdjs.EndCode.GDWINObjects1.length = 0;
+gdjs.EndCode.GDWINObjects2.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95953Objects1.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95953Objects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595towerObjects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595towerObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595towerObjects1.length = 0;
+gdjs.EndCode.GDAlternative_9595towerObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595CastleObjects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595CastleObjects2.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95952Objects1.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95952Objects2.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95951Objects1.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_95951Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95952Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95952Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95951Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_95952Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_95952Objects2.length = 0;
+gdjs.EndCode.GDMayan_9595PyramidObjects1.length = 0;
+gdjs.EndCode.GDMayan_9595PyramidObjects2.length = 0;
+gdjs.EndCode.GDRed_9595house_95951Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_95951Objects2.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95952Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95952Objects2.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95951Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95951Objects2.length = 0;
+gdjs.EndCode.GDSmall_9595CastleObjects1.length = 0;
+gdjs.EndCode.GDSmall_9595CastleObjects2.length = 0;
+gdjs.EndCode.GDSmall_9595towerObjects1.length = 0;
+gdjs.EndCode.GDSmall_9595towerObjects2.length = 0;
+gdjs.EndCode.GDRed_9595house_95952Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_95952Objects2.length = 0;
+gdjs.EndCode.GDTowerObjects1.length = 0;
+gdjs.EndCode.GDTowerObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95953Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95953Objects2.length = 0;
+gdjs.EndCode.GDpyramidObjects1.length = 0;
+gdjs.EndCode.GDpyramidObjects2.length = 0;
+gdjs.EndCode.GDDead_9595treeObjects1.length = 0;
+gdjs.EndCode.GDDead_9595treeObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95951Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95951Objects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95952Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95952Objects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95954Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95954Objects2.length = 0;
+gdjs.EndCode.GDFrozen_9595pine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDFrozen_9595pine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDFrozen_9595treeObjects1.length = 0;
+gdjs.EndCode.GDFrozen_9595treeObjects2.length = 0;
+gdjs.EndCode.GDFrozen_9595long_9595treeObjects1.length = 0;
+gdjs.EndCode.GDFrozen_9595long_9595treeObjects2.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95951Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95952Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95952Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95953Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95953Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95954Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95954Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95955Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95955Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95956Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95956Objects2.length = 0;
+gdjs.EndCode.GDLong_9595orange_9595treeObjects1.length = 0;
+gdjs.EndCode.GDLong_9595orange_9595treeObjects2.length = 0;
+gdjs.EndCode.GDLong_9595treeObjects1.length = 0;
+gdjs.EndCode.GDLong_9595treeObjects2.length = 0;
+gdjs.EndCode.GDLong_9595snow_9595treeObjects1.length = 0;
+gdjs.EndCode.GDLong_9595snow_9595treeObjects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95951Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95951Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95953Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95953Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95954Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95954Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95952Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95952Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595pine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDOrange_9595pine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95951Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95951Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95953Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95953Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595treeObjects1.length = 0;
+gdjs.EndCode.GDOrange_9595treeObjects2.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95952Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95952Objects2.length = 0;
+gdjs.EndCode.GDPalm_9595treeObjects1.length = 0;
+gdjs.EndCode.GDPalm_9595treeObjects2.length = 0;
+gdjs.EndCode.GDSnow_9595pine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDSnow_9595pine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDPine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDPine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDTreeObjects1.length = 0;
+gdjs.EndCode.GDTreeObjects2.length = 0;
+gdjs.EndCode.GDbush_95951Objects1.length = 0;
+gdjs.EndCode.GDbush_95951Objects2.length = 0;
+gdjs.EndCode.GDSnow_9595treeObjects1.length = 0;
+gdjs.EndCode.GDSnow_9595treeObjects2.length = 0;
+gdjs.EndCode.GDbush_95952Objects1.length = 0;
+gdjs.EndCode.GDbush_95952Objects2.length = 0;
+gdjs.EndCode.GDbush_95953Objects1.length = 0;
+gdjs.EndCode.GDbush_95953Objects2.length = 0;
+gdjs.EndCode.GDbush_95954Objects1.length = 0;
+gdjs.EndCode.GDbush_95954Objects2.length = 0;
+gdjs.EndCode.GDcactus_95951Objects1.length = 0;
+gdjs.EndCode.GDcactus_95951Objects2.length = 0;
+gdjs.EndCode.GDcactus_95952Objects1.length = 0;
+gdjs.EndCode.GDcactus_95952Objects2.length = 0;
+gdjs.EndCode.GDcactus_95953Objects1.length = 0;
+gdjs.EndCode.GDcactus_95953Objects2.length = 0;
+gdjs.EndCode.GDFull_9595moonObjects1.length = 0;
+gdjs.EndCode.GDFull_9595moonObjects2.length = 0;
+gdjs.EndCode.GDIron_9595fenceObjects1.length = 0;
+gdjs.EndCode.GDIron_9595fenceObjects2.length = 0;
+gdjs.EndCode.GDSunObjects1.length = 0;
+gdjs.EndCode.GDSunObjects2.length = 0;
+
+gdjs.EndCode.eventsList1(runtimeScene);
+gdjs.EndCode.GDWINObjects1.length = 0;
+gdjs.EndCode.GDWINObjects2.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95953Objects1.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95953Objects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595towerObjects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595towerObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595towerObjects1.length = 0;
+gdjs.EndCode.GDAlternative_9595towerObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595CastleObjects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Small_9595CastleObjects2.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95952Objects1.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95952Objects2.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95951Objects1.length = 0;
+gdjs.EndCode.GDBackground_9595Mountain_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_95951Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95952Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95952Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95951Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_9595small_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595house_95952Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595house_95952Objects2.length = 0;
+gdjs.EndCode.GDMayan_9595PyramidObjects1.length = 0;
+gdjs.EndCode.GDMayan_9595PyramidObjects2.length = 0;
+gdjs.EndCode.GDRed_9595house_95951Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_95951Objects2.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95952Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95952Objects2.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95951Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_9595small_95951Objects2.length = 0;
+gdjs.EndCode.GDSmall_9595CastleObjects1.length = 0;
+gdjs.EndCode.GDSmall_9595CastleObjects2.length = 0;
+gdjs.EndCode.GDSmall_9595towerObjects1.length = 0;
+gdjs.EndCode.GDSmall_9595towerObjects2.length = 0;
+gdjs.EndCode.GDRed_9595house_95952Objects1.length = 0;
+gdjs.EndCode.GDRed_9595house_95952Objects2.length = 0;
+gdjs.EndCode.GDTowerObjects1.length = 0;
+gdjs.EndCode.GDTowerObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95953Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95953Objects2.length = 0;
+gdjs.EndCode.GDpyramidObjects1.length = 0;
+gdjs.EndCode.GDpyramidObjects2.length = 0;
+gdjs.EndCode.GDDead_9595treeObjects1.length = 0;
+gdjs.EndCode.GDDead_9595treeObjects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95951Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95951Objects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95952Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95952Objects2.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95954Objects1.length = 0;
+gdjs.EndCode.GDAlternative_9595Bush_95954Objects2.length = 0;
+gdjs.EndCode.GDFrozen_9595pine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDFrozen_9595pine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDFrozen_9595treeObjects1.length = 0;
+gdjs.EndCode.GDFrozen_9595treeObjects2.length = 0;
+gdjs.EndCode.GDFrozen_9595long_9595treeObjects1.length = 0;
+gdjs.EndCode.GDFrozen_9595long_9595treeObjects2.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95951Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95951Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95952Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95952Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95953Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595Small_9595tree_95953Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95954Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95954Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95955Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95955Objects2.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95956Objects1.length = 0;
+gdjs.EndCode.GDGreen_9595small_9595tree_95956Objects2.length = 0;
+gdjs.EndCode.GDLong_9595orange_9595treeObjects1.length = 0;
+gdjs.EndCode.GDLong_9595orange_9595treeObjects2.length = 0;
+gdjs.EndCode.GDLong_9595treeObjects1.length = 0;
+gdjs.EndCode.GDLong_9595treeObjects2.length = 0;
+gdjs.EndCode.GDLong_9595snow_9595treeObjects1.length = 0;
+gdjs.EndCode.GDLong_9595snow_9595treeObjects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95951Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95951Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95953Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95953Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95954Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95954Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95952Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595Bush_95952Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595pine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDOrange_9595pine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95951Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95951Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95953Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95953Objects2.length = 0;
+gdjs.EndCode.GDOrange_9595treeObjects1.length = 0;
+gdjs.EndCode.GDOrange_9595treeObjects2.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95952Objects1.length = 0;
+gdjs.EndCode.GDOrange_9595small_9595tree_95952Objects2.length = 0;
+gdjs.EndCode.GDPalm_9595treeObjects1.length = 0;
+gdjs.EndCode.GDPalm_9595treeObjects2.length = 0;
+gdjs.EndCode.GDSnow_9595pine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDSnow_9595pine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDPine_9595treeObjects1.length = 0;
+gdjs.EndCode.GDPine_9595treeObjects2.length = 0;
+gdjs.EndCode.GDTreeObjects1.length = 0;
+gdjs.EndCode.GDTreeObjects2.length = 0;
+gdjs.EndCode.GDbush_95951Objects1.length = 0;
+gdjs.EndCode.GDbush_95951Objects2.length = 0;
+gdjs.EndCode.GDSnow_9595treeObjects1.length = 0;
+gdjs.EndCode.GDSnow_9595treeObjects2.length = 0;
+gdjs.EndCode.GDbush_95952Objects1.length = 0;
+gdjs.EndCode.GDbush_95952Objects2.length = 0;
+gdjs.EndCode.GDbush_95953Objects1.length = 0;
+gdjs.EndCode.GDbush_95953Objects2.length = 0;
+gdjs.EndCode.GDbush_95954Objects1.length = 0;
+gdjs.EndCode.GDbush_95954Objects2.length = 0;
+gdjs.EndCode.GDcactus_95951Objects1.length = 0;
+gdjs.EndCode.GDcactus_95951Objects2.length = 0;
+gdjs.EndCode.GDcactus_95952Objects1.length = 0;
+gdjs.EndCode.GDcactus_95952Objects2.length = 0;
+gdjs.EndCode.GDcactus_95953Objects1.length = 0;
+gdjs.EndCode.GDcactus_95953Objects2.length = 0;
+gdjs.EndCode.GDFull_9595moonObjects1.length = 0;
+gdjs.EndCode.GDFull_9595moonObjects2.length = 0;
+gdjs.EndCode.GDIron_9595fenceObjects1.length = 0;
+gdjs.EndCode.GDIron_9595fenceObjects2.length = 0;
+gdjs.EndCode.GDSunObjects1.length = 0;
+gdjs.EndCode.GDSunObjects2.length = 0;
+
+
+return;
+
+}
+
+gdjs['EndCode'] = gdjs.EndCode;
